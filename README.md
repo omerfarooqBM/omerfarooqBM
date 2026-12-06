@@ -246,6 +246,64 @@ The terminal, activity and city cards are drawn by [`scripts/generate.mjs`](http
 
 </details>
 
+## ☕ Support my work
+
+If something I built or shared helped you, you can say thanks with a small tip. It's never expected, and always appreciated.
+
+<p align="center">
+  <a href="https://6100536619732.gumroad.com/coffee"><img src="https://img.shields.io/badge/Coffee_on_Gumroad-FF90E8?style=for-the-badge&logo=gumroad&logoColor=black" alt="Treat me to a coffee on Gumroad" /></a>
+  <a href="https://omerfarooqbm.github.io/#support"><img src="https://img.shields.io/badge/Tip_in_crypto-F7931A?style=for-the-badge&logo=bitcoin&logoColor=white" alt="Tip in Bitcoin or USDT" /></a>
+</p>
+
+<details>
+<summary><b>🪙 Crypto addresses and QR codes</b></summary>
+<br />
+
+In your wallet or exchange app, tap **Send** (exchanges often call it **Withdraw**), pick the same coin **and the same network**, then scan the QR code or paste the address. Coins sent on any other network can be lost for good.
+
+<table>
+<tr>
+<td><img src="assets/support/bitcoin.svg" width="150" alt="QR code for the Bitcoin address" /></td>
+<td>
+
+**Bitcoin (BTC)** · network: **Bitcoin**
+
+```text
+16oZYuCfEmMwFXMfZgyePMTusSEVBTNcDm
+```
+
+</td>
+</tr>
+<tr>
+<td><img src="assets/support/usdt-trc20.svg" width="150" alt="QR code for the USDT address on TRON (TRC20)" /></td>
+<td>
+
+**USDT** · network: **TRON (TRC20)**
+
+```text
+TYHgaxxTWqnKGJtJecNELJE9S1DR3EP4Mu
+```
+
+</td>
+</tr>
+<tr>
+<td><img src="assets/support/usdt-bep20.svg" width="150" alt="QR code for the USDT address on BNB Smart Chain (BEP20)" /></td>
+<td>
+
+**USDT** · network: **BNB Smart Chain (BEP20)**
+
+```text
+0xa7088d00891cc70d402e6d609d6af8b542d9b18a
+```
+
+</td>
+</tr>
+</table>
+
+Want a live thank-you the moment your tip arrives? Send it from the [support section of my portfolio](https://omerfarooqbm.github.io/#support).
+
+</details>
+
 ## 🤝 Connect
 
 <p align="center">
