@@ -205,11 +205,11 @@ Most of my work lives in private client repositories, so every number on this pa
 | 197 | 238 | 201 | 203 | 116 | 214 | 357 | 217 | 191 | 128 | 75 | 279 |
 
 - **All-time:** 5,368 contributions since May 2019
-- **Last 12 months:** 2,486 contributions across 277 active days
-- **Streaks:** 9 days current · 52 days longest (25 Mar – 15 May 2026)
+- **Last 12 months:** 2,457 contributions across 277 active days
+- **Streaks:** 52 days longest (25 Mar – 15 May 2026)
 - **Best day:** 65 contributions on 8 Dec 2026 · most active on Tuesdays
 
-<sub>Refreshed automatically · last update 13 Dec 2026</sub>
+<sub>Refreshed automatically · last update 14 Dec 2026</sub>
 
 <!-- stats:end -->
 
