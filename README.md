@@ -196,20 +196,20 @@ Most of my work lives in private client repositories, so every number on this pa
 
 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| 374 | 126 | 49 | 1,381 | 1,021 | 2,416 |
+| 374 | 126 | 49 | 1,381 | 1,021 | 2,418 |
 
 **Last 12 months**
 
 | Jan ’26 | Feb ’26 | Mar ’26 | Apr ’26 | May ’26 | Jun ’26 | Jul ’26 | Aug ’26 | Sep ’26 | Oct ’26 | Nov ’26 | Dec ’26 |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| 197 | 238 | 201 | 203 | 116 | 214 | 357 | 217 | 191 | 128 | 75 | 279 |
+| 197 | 238 | 201 | 203 | 116 | 214 | 357 | 217 | 191 | 128 | 75 | 281 |
 
-- **All-time:** 5,368 contributions since May 2019
-- **Last 12 months:** 2,457 contributions across 277 active days
+- **All-time:** 5,370 contributions since May 2019
+- **Last 12 months:** 2,459 contributions across 278 active days
 - **Streaks:** 52 days longest (25 Mar – 15 May 2026)
 - **Best day:** 65 contributions on 8 Dec 2026 · most active on Tuesdays
 
-<sub>Refreshed automatically · last update 14 Dec 2026</sub>
+<sub>Refreshed automatically · last update 15 Dec 2026</sub>
 
 <!-- stats:end -->
 
