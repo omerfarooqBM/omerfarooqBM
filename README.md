@@ -206,10 +206,10 @@ Most of my work lives in private client repositories, so every number on this pa
 
 - **All-time:** 5,678 contributions since May 2019
 - **Last 12 months:** 2,728 contributions across 283 active days
-- **Streaks:** 4 days current · 52 days longest (25 Mar – 15 May 2026)
+- **Streaks:** 52 days longest (25 Mar – 15 May 2026)
 - **Best day:** 75 contributions on 29 Dec 2026 · most active on Tuesdays
 
-<sub>Refreshed automatically · last update 1 Jan 2027</sub>
+<sub>Refreshed automatically · last update 2 Jan 2027</sub>
 
 <!-- stats:end -->
 
